@@ -1,0 +1,5 @@
+# If your Express backend (server.ts) is hosted separately (e.g. Render, Railway, Fly.io),
+# uncomment the line below and replace YOUR-BACKEND-URL with your backend origin so /api/* proxies cleanly:
+# /api/*  https://YOUR-BACKEND-URL/api/:splat  200
+
+/*  /index.html  200

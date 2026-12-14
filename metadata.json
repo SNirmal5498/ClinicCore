@@ -1,0 +1,6 @@
+{
+  "name": "ClinicCore",
+  "description": "Commercial clinic management platform for managing doctors, patients, appointments, medical records, prescriptions, and billing with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
