@@ -1,12 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://cliniccore.ai.studio/" />
-</div>
-
 # Run and deploy your AI Studio app
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/f2a65b1a-d15b-4ba6-815b-ff8c355d0b66
+View your app in AI Studio: https://cliniccore.ai.studio/
 
 ## Run Locally
 
